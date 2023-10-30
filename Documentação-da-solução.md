@@ -1,1 +1,0 @@
-Esta documentação tem como finalidade descrever os principais endpoints e sua utilização na solução do problema proposto.
