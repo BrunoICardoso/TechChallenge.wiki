@@ -85,6 +85,16 @@ Para criar um pedido é opcional informar o id de um usuário (de acordo com a o
 }
 ```
 
+### Atualizar status do pedido
+
+`PUT /api/Order/{orderId}?orderStatus=1`
+
+### Listar pedidos
+
+`GET /api/Order?orderStatus=2`
+
+Os pedidos podem ser filtrados por status (recebido, em preparação, pronto ou finalizado). Se nenhum status for informado, todos os pedidos são retornados.
+
 ***
 
 Obs.: Sugerimos que, para verificar o payload completo a ser enviado em cada endpoint, seja consultada a documentação do Swagger disponibilizada na API e/ou a collection do Postman disponibilizada no repositório.
