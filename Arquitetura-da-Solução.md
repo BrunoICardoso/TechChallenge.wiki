@@ -1,5 +1,5 @@
-<Desenho da arquitetura>
+Desenho da arquitetura
 
 ## Descrição
 
-<Vídeo>
+Vídeo
