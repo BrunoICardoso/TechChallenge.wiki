@@ -1,4 +1,4 @@
-### Criar requisição de pagamento
+## Criar requisição de pagamento
 
 A criação de uma requisição de pagamento é realizado pelo endpoint de pagamentos, informando qual o valor a ser pago, o identificador do pedido e a URL que será chamada quando o pagamento for feito.
 
@@ -11,13 +11,13 @@ A criação de uma requisição de pagamento é realizado pelo endpoint de pagam
   "callbackUrl": "<string>",
 }
 ```
-### Consulta de requisição de pagamento
+## Consulta de requisição de pagamento
 
 É possível ver os detalhes de uma requisição de pagamento informando o identificador da requisição de pagamento.
 
 `GET /api/payments/{paymentRequesterId}`
 
-### Efetuar pagamento
+## Efetuar pagamento
 
 Para efetuar um pagamento é necessário informar qual o identificador da requisição de pagamento.
 
