@@ -21,5 +21,5 @@ A criação de uma requisição de pagamento é realizado pelo endpoint de pagam
 
 Para efetuar um pagamento é necessário informar qual o identificador da requisição de pagamento.
 
-`POST/api/payments/{paymentRequesterId}:pay`
+`POST/api/payments/{paymentRequesterId}/pay`
 
