@@ -1,3 +1,5 @@
+## Descrição
+
 Nosso projeto é composto de uma API representando o serviço de gestão da lanchonete e um banco de dados SQL Server.
 
 Adicionalmente, pensando em representar o ciclo de vida completo de um pedido, optamos por criar um serviço de pagamento _fake_ para simular o processamento de pagamento por um serviço externo. Esse serviço de pagamento também faz uso de um banco de dados SQL Server.
