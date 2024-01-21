@@ -1,10 +1,11 @@
 Esta documentação tem como finalidade descrever os principais endpoints e sua utilização na solução do problema proposto.
 
-## Cadastro do cliente
+## Cadastrar/editar cliente
 
 O cadastro do cliente é realizado pelo endpoint de cadastro de usuário, informando o CPF, nome, email e tipo do usuário. Esse endpoint é responsável pelo cadastro de qualquer tipo de usuário, não exclusivamente de clientes.
 
 `POST /api/User`
+`PUT /api/User/{userId}`
 
 ```json
 {
@@ -14,6 +15,11 @@ O cadastro do cliente é realizado pelo endpoint de cadastro de usuário, inform
   "userType": 1
 }
 ```
+
+## Ver detalhes/excluir cliente
+
+`GET /api/User/{userId}`
+`DELETE /api/User/{userId}`
 
 ## Identificação do cliente via CPF
 
@@ -89,11 +95,21 @@ Para criar um pedido é opcional informar o id de um usuário (de acordo com a o
 
 `PUT /api/Order/{orderId}?orderStatus=1`
 
+### Excluir pedido
+
+`DELETE /api/Order/{orderId}`
+
 ### Listar pedidos
 
 `GET /api/Order?orderStatus=2`
 
 Os pedidos podem ser filtrados por status (recebido, em preparação, pronto ou finalizado). Se nenhum status for informado, todos os pedidos são retornados.
+
+### Aprovar pedido
+
+Para aprovar o pedido é necessário informar o id do pedido que está sendo aprovado. Ao aprovar o pedido o seu status é alterado para Pagamento Aprovado.
+
+`POST /api/Order/{orderId}/approve`
 
 ***
 
