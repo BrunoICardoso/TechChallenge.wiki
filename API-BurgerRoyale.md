@@ -95,6 +95,10 @@ Para criar um pedido é opcional informar o id de um usuário (de acordo com a o
 
 `PUT /api/Order/{orderId}?orderStatus=1`
 
+### Detalhes do pedido
+
+`GET /api/Order/{orderId}`
+
 ### Excluir pedido
 
 `DELETE /api/Order/{orderId}`
