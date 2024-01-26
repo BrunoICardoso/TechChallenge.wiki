@@ -21,3 +21,6 @@ Já o servidor de banco de dados é executado em apenas 1 pod. Possuímos apenas
 O deployment dos 3 serviços obtém as imagens do DockerHub, inclusive das APIs desenvolvidas.
 
 ![Architecture_v2 drawio](https://github.com/BrunoICardoso/TechChallenge/assets/15067098/3ab88cd8-0661-442a-bde2-1e99638a048c)
+
+## Explicação da arquitetura e demonstrativo de execução
+[Link para o vídeo](https://youtu.be/Eky5FDs3v8A)
